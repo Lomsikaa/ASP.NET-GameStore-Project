@@ -1,6 +1,8 @@
 bin/
 obj/
 
+Migrations/
 appsettings.json
+
 *.db
 *.log
