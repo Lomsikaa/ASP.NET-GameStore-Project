@@ -1,0 +1,90 @@
+//                            Games Endpoints
+GET http://localhost:5055/Games
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsImlkIjoiMiIsImV4cCI6MTc2MzkxODk3MywiaXNzIjoiR2FtZVN0b3JlRnVsbCIsImF1ZCI6IkdhbWVTdG9yZUZ1bGxVc2VycyJ9.I1s7Dq28pK2wDJLYBQQPSaG6NHXYZT8STKPEBBEqkmM
+
+###
+GET http://localhost:5055/Games/4
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsImlkIjoiMiIsImV4cCI6MTc2MzkxODEyOSwiaXNzIjoiR2FtZVN0b3JlRnVsbCIsImF1ZCI6IkdhbWVTdG9yZUZ1bGxVc2VycyJ9.nICUSAVLhv0ZNlaFQvDEG-uWMdez2oCON7BWUJC86WQ
+
+### CREATE GAME 1
+POST http://localhost:5055/Games
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJsb21zIiwiaWQiOiI0IiwiZXhwIjoxNzYzOTE3OTQzLCJpc3MiOiJHYW1lU3RvcmVGdWxsIiwiYXVkIjoiR2FtZVN0b3JlRnVsbFVzZXJzIn0.2Fgi5jJ1XEFE7M3MPCfiTKh_vCmoCxc7HApUOQRZ9vk
+
+{
+  "title": "Fighting Game 1",
+  "genreId": 1,
+  "price": 29.99,
+  "releaseDate": "2025-12-01"
+}
+
+### CREATE GAME 2
+POST http://localhost:5055/Games
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJsb21zIiwiaWQiOiI0IiwiZXhwIjoxNzYzOTE3OTQzLCJpc3MiOiJHYW1lU3RvcmVGdWxsIiwiYXVkIjoiR2FtZVN0b3JlRnVsbFVzZXJzIn0.2Fgi5jJ1XEFE7M3MPCfiTKh_vCmoCxc7HApUOQRZ9vk
+
+{
+  "title": "Roleplay Adventure",
+  "genreId": 2,
+  "price": 49.99,
+  "releaseDate": "2024-11-15"
+}
+
+### CREATE GAME 3
+POST http://localhost:5055/Games
+Content-Type: application/json
+
+{
+  "title": "Fast Racer",
+  "genreId": 4,
+  "price": 19.99,
+  "releaseDate": "2023-06-20"
+}
+
+### UPDATE GAME
+PUT http://localhost:5055/Games/4
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsImlkIjoiMiIsImV4cCI6MTc2MzkxODk3MywiaXNzIjoiR2FtZVN0b3JlRnVsbCIsImF1ZCI6IkdhbWVTdG9yZUZ1bGxVc2VycyJ9.I1s7Dq28pK2wDJLYBQQPSaG6NHXYZT8STKPEBBEqkmM
+
+{
+  "id": 1,
+  "title": "Fighting Game 1 Deluxe",
+  "genreId": 1,
+  "price": 39.99,
+  "releaseDate": "2025-12-10"
+}
+
+### DELETE GAME
+DELETE http://localhost:5055/Games/4
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJsdWthIiwiaWQiOiI1IiwiZXhwIjoxNzYzOTE4NzYxLCJpc3MiOiJHYW1lU3RvcmVGdWxsIiwiYXVkIjoiR2FtZVN0b3JlRnVsbFVzZXJzIn0._n5aDjXtppM7oTXt_Xv2M-9bQFk9e_lku4qO2uNjAr4
+
+//                             Users Endpoints
+### REGISTER USER
+POST http://localhost:5055/users/register
+Content-Type: application/json
+
+{
+  "username": "luka",
+  "password": "luka123",
+  "email": "luka@gmail.com"
+}
+
+### LOGIN USER
+POST http://localhost:5055/users/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "admin123"
+}
+
+### GET ALL USERS
+GET http://localhost:5055/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsImlkIjoiMiIsImV4cCI6MTc2MzkxODk3MywiaXNzIjoiR2FtZVN0b3JlRnVsbCIsImF1ZCI6IkdhbWVTdG9yZUZ1bGxVc2VycyJ9.I1s7Dq28pK2wDJLYBQQPSaG6NHXYZT8STKPEBBEqkmM
+
+### GET SINGLE USER
+GET http://localhost:5055/users/5
+
+### DELETE A USER
+DELETE http://localhost:5055/users/5
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJsb21zIiwiaWQiOiI0IiwiZXhwIjoxNzYzOTE4OTA4LCJpc3MiOiJHYW1lU3RvcmVGdWxsIiwiYXVkIjoiR2FtZVN0b3JlRnVsbFVzZXJzIn0.n8nTzP_3c0TS_3GMr1_yejiGgsblouLxzTcnS1SsbyY
